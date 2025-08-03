@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Say Hello with Button</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    #message {
+      margin-top: 20px;
+      font-size: 24px;
+      color: green;
+      font-weight: bold;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      border-radius: 10px;
+      background-color: royalblue;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: darkblue;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome!</h1>
+
+  <button onclick="sayHello()">Click to Say Hello</button>
+
+  <div id="message"></div>
+
+  <script>
+    function sayHello() {
+      document.getElementById("message").innerHTML = "Hello Shahmeer!";
+    }
+  </script>
+
+</body>
+</html>
+
